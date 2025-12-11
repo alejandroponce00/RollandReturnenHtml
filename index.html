@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll and Return - Juego de Dados</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="mainMenu">
+            <h1>🎲 ROLL & RETURN 🎲</h1>
+            <p class="subtitle">Juego de Dados - Versión Web 2025</p>
+            <button class="menu-btn btn-jugar" onclick="startGame()">1 - JUGAR</button>
+            <button class="menu-btn btn-estadisticas" onclick="showStats()">2 - ESTADÍSTICAS</button>
+            <button class="menu-btn btn-creditos" onclick="showCredits()">3 - CRÉDITOS</button>
+        </div>
+
+        <div id="nameInput" class="game-screen">
+            <h2 class="phase-title">Ingreso de Jugadores</h2>
+            <input type="text" id="player1Name" placeholder="Nombre del Jugador 1">
+            <input type="text" id="player2Name" placeholder="Nombre del Jugador 2">
+            <button class="btn-primary" onclick="startPhaseInitial()">Comenzar Juego</button>
+            <button class="back-btn" onclick="backToMenu()">Volver</button>
+        </div>
+
+        <div id="gameScreen" class="game-screen">
+            <div id="gameContent"></div>
+        </div>
+
+        <div id="statsScreen" class="game-screen">
+            <h2 class="phase-title">📊 Estadísticas</h2>
+            <div id="statsContent" style="text-align: center; padding: 20px;"></div>
+            <button class="back-btn" onclick="backToMenu()">Volver</button>
+        </div>
+
+        <div id="creditsScreen" class="game-screen">
+            <h2 class="phase-title">👨‍💻 Créditos</h2>
+            <div style="text-align: center; padding: 20px; font-size: 1.1em;">
+                <strong>Roll and Return</strong><br>
+                Versión Web 2025<br><br>
+                Tecnicatura Universitaria en Programación<br>
+                Programación I - Año 2025 <br><br>
+                Desarrollado a partir de un proyecto en C++<br><br>
+                Alumnos:Alberto Alejandro Ponce||Santiago Centurion||German Agustin Giujus||Nicolás Agustin Legal
+                Tecnologías: HTML5, CSS3, JavaScript
+            </div>
+            <button class="back-btn" onclick="backToMenu()">Volver</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
